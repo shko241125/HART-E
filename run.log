@@ -1,0 +1,26 @@
+archives,rows 945 1127004
+archive output hash 90360f84982abca9506b0ad0a2c97c39bdaa106ce0fe50ebc06bcee314c464aa
+train-selected [1, 12, 0, 3] total review alerts 9
+fit [['20220224', 'RUS-UKR', ['20220224041500'], []], ['20231007', 'ISR-PSE', ['20231007060000'], []], ['20250613', 'IRN-ISR', ['20250613011500'], []]] holdout [['20260228', 'IRN-USA', ['20260228080000'], []], ['20261228', 'CUB-USA', [], []]]
+K2 reference [['20220224', 'RUS-UKR', ['20220224000000'], ['20220217000000']], ['20231007', 'ISR-PSE', ['20231007003000'], ['20230930003000']], ['20250613', 'IRN-ISR', ['20250613001500'], []], ['20260228', 'IRN-USA', ['20260228000000'], ['20260221053000']], ['20261228', 'CUB-USA', ['20261228080000'], []]] 355
+coverage Counter({'20220217': 96, '20220224': 96, '20230930': 96, '20231007': 96, '20250606': 96, '20250613': 96, '20260221': 96, '20260228': 96, '20261221': 96, '20261228': 81})
+[1, 2, 0, None] pairs 5 controls 3 review load 355
+[1, 3, 0, None] pairs 5 controls 3 review load 141
+[1, 5, 0, None] pairs 5 controls 1 review load 50
+[1, 8, 0, None] pairs 5 controls 1 review load 23
+[1, 12, 0, 3] pairs 4 controls 0 review load 9
+[['20220224', 'RUS-UKR', ['20220224041500'], []], ['20231007', 'ISR-PSE', ['20231007060000'], []], ['20250613', 'IRN-ISR', ['20250613011500'], []], ['20260228', 'IRN-USA', ['20260228080000'], []], ['20261228', 'CUB-USA', [], []]]
+RUS-UKR 16 ['www.news8000.com', 'www.msn.com', 'napavalleyregister.com']
+ISR-PSE 12 ['infotel.ca', 'www.aa.com.tr', 'www.actionnewsjax.com']
+IRN-ISR 16 ['theworld.org', 'wcyb.com', 'www.ynetnews.com']
+IRN-USA 17 ['spectator.org', 'www.nzherald.co.nz', 'www.livemint.com']
+[3, 3, 0, None] pairs 5 controls 3 review load 249
+[['20220224', 'RUS-UKR', ['20220224000000'], ['20220217000000']], ['20231007', 'ISR-PSE', ['20231007003000'], ['20230930003000']], ['20250613', 'IRN-ISR', ['20250613003000'], []], ['20260228', 'IRN-USA', ['20260228004500'], ['20260221053000']], ['20261228', 'CUB-USA', ['20261228080000'], []]]
+RUS-UKR 4 ['www.record-eagle.com', 'www.smh.com.au', 'www.zerohedge.com']
+ISR-PSE 3 ['www.bignewsnetwork.com', 'www.aa.com.tr', 'www.irishtimes.com']
+IRN-ISR 3 ['www.997wtn.com', 'www.breitbart.com', 'theworld.org']
+IRN-USA 3 ['nypost.com', 'www.wyomingnewsnow.tv', 'www.watoday.com.au']
+CUB-USA 5 ['www.abc.net.au', 'www.straitstimes.com', 'ktrh.iheart.com']
+frozen engine a3ed2c02b49033cea7df20f3f0083afb9b3a0a647ef5fc540f1fc79c1b91f08c
+[1, 12, 0, 3] 9 outbox verified after restart
+[3, 3, 0, None] 249 outbox verified after restart

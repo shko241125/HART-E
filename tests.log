@@ -1,0 +1,19 @@
+test_count_mismatch (test_collector.CollectorTest.test_count_mismatch) ... ok
+test_idempotent_update (test_collector.CollectorTest.test_idempotent_update) ... ok
+test_impact_missing (test_collector.CollectorTest.test_impact_missing) ... ok
+test_invalid_not_empty (test_collector.CollectorTest.test_invalid_not_empty) ... ok
+test_partial_counts (test_collector.CollectorTest.test_partial_counts) ... ok
+test_rss_low_magnitude_disaster_candidate (test_collector.CollectorTest.test_rss_low_magnitude_disaster_candidate) ... ok
+test_separate_source_ids (test_collector.CollectorTest.test_separate_source_ids) ... ok
+test_bad_archive (test_engine.Check.test_bad_archive) ... ok
+test_copy (test_engine.Check.test_copy) ... ok
+test_future (test_engine.Check.test_future) ... ok
+test_gate (test_engine.Check.test_gate) ... ok
+test_missing (test_engine.Check.test_missing) ... ok
+test_restart (test_engine.Check.test_restart) ... ok
+test_traffic (test_engine.Check.test_traffic) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.008s
+
+OK
